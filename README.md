@@ -1,5 +1,3 @@
-readme_content = """# Data Visualization with Matplotlib and Seaborn
-
 ## Project Overview
 This project focuses on exploring and visualizing the Seaborn Tips dataset using Python libraries such as Matplotlib, Seaborn, Pandas, and NumPy. It aims to identify patterns in restaurant bills, customer tipping behaviour, and relationships between numerical variables.
 
